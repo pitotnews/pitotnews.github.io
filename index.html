@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitot News | Engenharia</title>
+<meta name="description" content="Pitot News: curiosidades e notícias de engenharia, todos os dias.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="Pitot News | Engenharia">
+<meta property="og:description" content="pitoteando a engenharia. curiosidades e notícias todos os dias.">
+<meta property="og:image" content="https://pitotnews.github.io/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Libre+Franklin:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#141414; --paper:#f5f0e6; --red:#d2231c; --muted:#6b665c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { min-height:100vh; background:var(--paper); color:var(--ink); font-family:"Libre Franklin",system-ui,sans-serif;
+         display:flex; justify-content:center; padding:56px 20px 40px; }
+  main { width:100%; max-width:440px; text-align:center; }
+  .logo { width:104px; height:104px; border-radius:50%; display:block; margin:0 auto 18px; box-shadow:0 6px 20px rgba(0,0,0,.18); }
+  h1 { font-family:"Playfair Display",serif; font-weight:900; font-size:34px; letter-spacing:-.01em; }
+  h1 span { color:var(--red); }
+  .kicker { margin-top:6px; font-size:12px; font-weight:800; letter-spacing:.22em; text-transform:uppercase; color:var(--red); }
+  .bio { margin:14px auto 30px; max-width:330px; font-size:15px; line-height:1.45; color:var(--muted); }
+  a.btn { display:flex; align-items:center; gap:14px; width:100%; margin:0 0 12px; padding:16px 18px; border-radius:12px;
+          background:var(--ink); color:#fff; text-decoration:none; font-weight:700; font-size:16px; text-align:left;
+          transition:transform .12s ease, background .12s ease; }
+  a.btn:hover { transform:translateY(-2px); background:#000; }
+  a.btn.light { background:#fff; color:var(--ink); border:1.5px solid var(--ink); }
+  a.btn.light:hover { background:#fff; }
+  a.btn svg { flex:none; width:24px; height:24px; }
+  a.btn small { display:block; font-weight:500; font-size:13px; opacity:.7; margin-top:2px; }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--red); display:inline-block; margin-left:auto; flex:none; }
+  footer { margin-top:30px; font-size:12px; color:var(--muted); }
+  footer b { color:var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="Logo do Pitot News">
+  <h1>Pitot <span>News</span></h1>
+  <div class="kicker">Engenharia</div>
+  <p class="bio">pitoteando a engenharia. Curiosidades que parecem impossíveis e as notícias que importam, todos os dias.</p>
+
+  <a class="btn" href="https://www.instagram.com/pitotnews/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    <span>Instagram<small>Notícias às 8h e Reels todos os dias</small></span><i class="dot"></i>
+  </a>
+  <a class="btn" href="https://www.tiktok.com/@pitotnews_" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.1 1.6 3.6 3.5 3.9v3a7.4 7.4 0 0 1-3.5-1.1v6.4a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.7 2.7 0 1 0 1.8 2.5V3h3z"/></svg>
+    <span>TikTok<small>Curiosidades de engenharia</small></span><i class="dot"></i>
+  </a>
+  <a class="btn light" href="mailto:pitotnews@gmail.com?subject=Contato%20pelo%20site">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <span>Fale com a gente<small>Sugestões de pauta e parcerias</small></span>
+  </a>
+
+  <footer>Imagens e vídeos com licença livre, sempre com crédito. <b>Pitot News</b> © 2026</footer>
+</main>
+</body>
+</html>
